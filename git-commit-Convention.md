@@ -1,5 +1,5 @@
 # Commit Convention
-|이모지|Commit 타입|설명|
+|Emoji|Commit|설명|
 |-----------|----------|-------------------|
 |✨|`:sparkles:Feat:`|새로운 기능을 추가할 경우
 |📰|`:newspaper:NewFile:`|새 파일을 만들 때 (프로덕션 코드 X)
