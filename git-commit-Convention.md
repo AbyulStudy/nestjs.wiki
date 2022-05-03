@@ -2,6 +2,7 @@
 |Emoji|Commit|설명|
 |-----------|----------|-------------------|
 |✨|`:sparkles:Feat:`|새로운 기능을 추가할 경우
+|📚|`:books:Feat:`|새로운 기능을 추가할 경우
 |📰|`:newspaper:NewFile:`|새 파일을 만들 때 (프로덕션 코드 X)
 |🐛|`:bug:Report:`|버그 reporting 할때, @FIXME 주석 태그 삽입
 |🚑|`:ambulance:Fix:`|버그를 고친 경우
@@ -27,3 +28,6 @@
 ## 제목 작성법
 ## 본문 작성법
 ## 꼬리말 작성법
+
+emoji 참고 사이트
+https://emojipedia.org/
