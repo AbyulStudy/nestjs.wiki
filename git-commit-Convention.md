@@ -5,6 +5,7 @@
 |🦴|`:bone:interface:`|인터페이스 추가 할 경우
 |📚|`:books:Config:`|설정파일 작성시
 |📌|`:pushpin:Base:`|초기 파일 구조 작성시
+|❌|`:x:working:`|작업 중인 코드
 |📰|`:newspaper:NewFile:`|새 파일을 만들 때 (프로덕션 코드 X)
 |🐛|`:bug:Report:`|버그 reporting 할때, @FIXME 주석 태그 삽입
 |🚑|`:ambulance:Fix:`|버그를 고친 경우
