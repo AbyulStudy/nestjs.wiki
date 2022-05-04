@@ -2,6 +2,7 @@
 |Emoji|Commit|설명|
 |-----------|----------|-------------------|
 |✨|`:sparkles:Feat:`|새로운 기능을 추가할 경우
+|🦴|`:bone:interface:`|인터페이스 추가 할 경우
 |📚|`:books:Config:`|설정파일 작성시
 |📌|`:pushpin:Base:`|초기 파일 구조 작성시
 |📰|`:newspaper:NewFile:`|새 파일을 만들 때 (프로덕션 코드 X)
