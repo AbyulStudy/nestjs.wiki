@@ -2,6 +2,9 @@
 |Emoji|Commit|설명|
 |-----------|----------|-------------------|
 |✨|`:sparkles:Feat:`|새로운 기능을 추가할 경우
+|💡|`:bulb:Service:`|새로운 서비스을 추가할 경우
+|🚋|`:train:Controller:`|새로운 컨트롤러을 추가할 경우
+|🗺️|`:world_map:Route`|새로운 라우터을 추가할 경우
 |🦴|`:bone:interface:`|인터페이스 추가 할 경우
 |📚|`:books:Config:`|설정파일 작성시
 |📌|`:pushpin:Base:`|초기 파일 구조 작성시
